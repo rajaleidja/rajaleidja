@@ -145,11 +145,11 @@ Feel free to ask me anything, chat with me or send friend requests in social med
 
 ## Recent Blog Posts  
 <!-- BLOG-POST-LIST:START -->
+- [iFixit разобрали европейскую версию Nintendo Switch 2: заменить аккумулятор теперь можно с помощью отвёртки](https://habr.com/ru/articles/1114442/?utm_campaign=1114442&utm_source=habrahabr&utm_medium=rss)
+- [Дональд Кнут приостановил обработку новых сообщений об ошибках в своих книгах из‑за наплыва AI‑отчётов](https://habr.com/ru/articles/1114364/?utm_campaign=1114364&utm_source=habrahabr&utm_medium=rss)
 - [iFixit: ремонт Apple HomeView оказался «неоправданно сложным»](https://habr.com/ru/articles/1109636/?utm_campaign=1109636&utm_source=habrahabr&utm_medium=rss)
 - [Mercedes‑Benz показала две технологии, которые превращают стёкла автомобиля в дисплеи для пассажиров и других водителей](https://habr.com/ru/articles/1109092/?utm_campaign=1109092&utm_source=habrahabr&utm_medium=rss)
 - [Nvidia представила кластер из четырёх DGX Spark с 512 ГБ для запуска AI‑моделей размером до 700 млрд параметров](https://habr.com/ru/articles/1109072/?utm_campaign=1109072&utm_source=habrahabr&utm_medium=rss)
-- [Framework представила беспроводную клавиатуру с тачпадом и сменным аккумулятором](https://habr.com/ru/articles/1109062/?utm_campaign=1109062&utm_source=habrahabr&utm_medium=rss)
-- [Prusa выпустила плагин для интеграции Autodesk Fusion с Printables и EasyPrint](https://habr.com/ru/articles/1109046/?utm_campaign=1109046&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>  
