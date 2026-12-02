@@ -145,11 +145,11 @@ Feel free to ask me anything, chat with me or send friend requests in social med
 
 ## Recent Blog Posts  
 <!-- BLOG-POST-LIST:START -->
+- [Raspberry Pi переходит на ежедневные обновления сборок своей операционной системы](https://habr.com/ru/articles/1114866/?utm_campaign=1114866&utm_source=habrahabr&utm_medium=rss)
+- [Разработчик портировал старые версии iOS на iPod nano с 64 МБ оперативной памяти](https://habr.com/ru/articles/1114838/?utm_campaign=1114838&utm_source=habrahabr&utm_medium=rss)
+- [Разработчик представил LED‑значок для борьбы с дипфейками](https://habr.com/ru/articles/1114818/?utm_campaign=1114818&utm_source=habrahabr&utm_medium=rss)
+- [Обновление Google Authenticator лишило пользователей iOS 27 получать коды двухфакторной аутентификации](https://habr.com/ru/articles/1114812/?utm_campaign=1114812&utm_source=habrahabr&utm_medium=rss)
 - [iFixit разобрали европейскую версию Nintendo Switch 2: заменить аккумулятор теперь можно с помощью отвёртки](https://habr.com/ru/articles/1114442/?utm_campaign=1114442&utm_source=habrahabr&utm_medium=rss)
-- [Дональд Кнут приостановил обработку новых сообщений об ошибках в своих книгах из‑за наплыва AI‑отчётов](https://habr.com/ru/articles/1114364/?utm_campaign=1114364&utm_source=habrahabr&utm_medium=rss)
-- [iFixit: ремонт Apple HomeView оказался «неоправданно сложным»](https://habr.com/ru/articles/1109636/?utm_campaign=1109636&utm_source=habrahabr&utm_medium=rss)
-- [Mercedes‑Benz показала две технологии, которые превращают стёкла автомобиля в дисплеи для пассажиров и других водителей](https://habr.com/ru/articles/1109092/?utm_campaign=1109092&utm_source=habrahabr&utm_medium=rss)
-- [Nvidia представила кластер из четырёх DGX Spark с 512 ГБ для запуска AI‑моделей размером до 700 млрд параметров](https://habr.com/ru/articles/1109072/?utm_campaign=1109072&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>  
