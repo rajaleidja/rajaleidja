@@ -145,11 +145,11 @@ Feel free to ask me anything, chat with me or send friend requests in social med
 
 ## Recent Blog Posts  
 <!-- BLOG-POST-LIST:START -->
+- [Prusa выпустила MCP для управления 3D‑принтерами с помощью LLM](https://habr.com/ru/articles/1115762/?utm_campaign=1115762&utm_source=habrahabr&utm_medium=rss)
+- [Команда CocoaPods закрыла публикацию новых библиотек и версий в Trunk](https://habr.com/ru/articles/1115732/?utm_campaign=1115732&utm_source=habrahabr&utm_medium=rss)
 - [В игровом движке Godot появилась нативная поддержка Apple Vision Pro](https://habr.com/ru/articles/1115304/?utm_campaign=1115304&utm_source=habrahabr&utm_medium=rss)
 - [Bambu Lab представила свой первый 3D‑сканер](https://habr.com/ru/articles/1115232/?utm_campaign=1115232&utm_source=habrahabr&utm_medium=rss)
 - [JetBrains запустила программу добровольного ухода для сотрудников](https://habr.com/ru/articles/1115174/?utm_campaign=1115174&utm_source=habrahabr&utm_medium=rss)
-- [Raspberry Pi переходит на ежедневные обновления сборок своей операционной системы](https://habr.com/ru/articles/1114866/?utm_campaign=1114866&utm_source=habrahabr&utm_medium=rss)
-- [Разработчик портировал старые версии iOS на iPod nano с 64 МБ оперативной памяти](https://habr.com/ru/articles/1114838/?utm_campaign=1114838&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>  
