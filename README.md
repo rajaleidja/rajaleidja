@@ -145,11 +145,11 @@ Feel free to ask me anything, chat with me or send friend requests in social med
 
 ## Recent Blog Posts  
 <!-- BLOG-POST-LIST:START -->
+- [Авторы UTM выпустили бета‑версию открытого VNC‑клиента Marionette для iOS и iPadOS](https://habr.com/ru/articles/1116582/?utm_campaign=1116582&utm_source=habrahabr&utm_medium=rss)
 - [Tecno представила концепцию камеры смартфона с тремя объективами и одной матрицей](https://habr.com/ru/articles/1116502/?utm_campaign=1116502&utm_source=habrahabr&utm_medium=rss)
 - [Яндекс и EVM оснастят автомобили UMO инерциальной навигацией на случай потери спутникового сигнала](https://habr.com/ru/articles/1115864/?utm_campaign=1115864&utm_source=habrahabr&utm_medium=rss)
 - [Начался Advent of Code 2026 — ежегодный адвент‑календарь с задачами по программированию](https://habr.com/ru/articles/1115772/?utm_campaign=1115772&utm_source=habrahabr&utm_medium=rss)
 - [Prusa выпустила MCP для управления 3D‑принтерами с помощью LLM](https://habr.com/ru/articles/1115762/?utm_campaign=1115762&utm_source=habrahabr&utm_medium=rss)
-- [Команда CocoaPods закрыла публикацию новых библиотек и версий в Trunk](https://habr.com/ru/articles/1115732/?utm_campaign=1115732&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>  
