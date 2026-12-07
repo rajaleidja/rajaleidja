@@ -145,11 +145,11 @@ Feel free to ask me anything, chat with me or send friend requests in social med
 
 ## Recent Blog Posts  
 <!-- BLOG-POST-LIST:START -->
+- [Вышел Mastodon 5.0 с новым веб‑интерфейсом и единой страницей модерации](https://habr.com/ru/articles/1116724/?utm_campaign=1116724&utm_source=habrahabr&utm_medium=rss)
+- [Meta* заблокировала 1,5 млн аккаунтов в Австралии, чьих владельцев сочла младше 16 лет](https://habr.com/ru/articles/1116720/?utm_campaign=1116720&utm_source=habrahabr&utm_medium=rss)
+- [Apple Watch с функцией Siri Recap генерируют конспекты разговоров чужих людей](https://habr.com/ru/articles/1116710/?utm_campaign=1116710&utm_source=habrahabr&utm_medium=rss)
+- [Разработчик испытал Claude в роли пилота 80-граммового квадрокоптера](https://habr.com/ru/articles/1116708/?utm_campaign=1116708&utm_source=habrahabr&utm_medium=rss)
 - [Авторы UTM выпустили бета‑версию открытого VNC‑клиента Marionette для iOS и iPadOS](https://habr.com/ru/articles/1116582/?utm_campaign=1116582&utm_source=habrahabr&utm_medium=rss)
-- [Tecno представила концепцию камеры смартфона с тремя объективами и одной матрицей](https://habr.com/ru/articles/1116502/?utm_campaign=1116502&utm_source=habrahabr&utm_medium=rss)
-- [Яндекс и EVM оснастят автомобили UMO инерциальной навигацией на случай потери спутникового сигнала](https://habr.com/ru/articles/1115864/?utm_campaign=1115864&utm_source=habrahabr&utm_medium=rss)
-- [Начался Advent of Code 2026 — ежегодный адвент‑календарь с задачами по программированию](https://habr.com/ru/articles/1115772/?utm_campaign=1115772&utm_source=habrahabr&utm_medium=rss)
-- [Prusa выпустила MCP для управления 3D‑принтерами с помощью LLM](https://habr.com/ru/articles/1115762/?utm_campaign=1115762&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>  
