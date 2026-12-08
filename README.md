@@ -145,11 +145,11 @@ Feel free to ask me anything, chat with me or send friend requests in social med
 
 ## Recent Blog Posts  
 <!-- BLOG-POST-LIST:START -->
+- [Разработчик обучил нейросеть узнавать шахматистов по времени хода](https://habr.com/ru/articles/1117176/?utm_campaign=1117176&utm_source=habrahabr&utm_medium=rss)
 - [Вышел Mastodon 5.0 с новым веб‑интерфейсом и единой страницей модерации](https://habr.com/ru/articles/1116724/?utm_campaign=1116724&utm_source=habrahabr&utm_medium=rss)
 - [Meta* заблокировала 1,5 млн аккаунтов в Австралии, чьих владельцев сочла младше 16 лет](https://habr.com/ru/articles/1116720/?utm_campaign=1116720&utm_source=habrahabr&utm_medium=rss)
 - [Apple Watch с функцией Siri Recap генерируют конспекты разговоров чужих людей](https://habr.com/ru/articles/1116710/?utm_campaign=1116710&utm_source=habrahabr&utm_medium=rss)
 - [Разработчик испытал Claude в роли пилота 80-граммового квадрокоптера](https://habr.com/ru/articles/1116708/?utm_campaign=1116708&utm_source=habrahabr&utm_medium=rss)
-- [Авторы UTM выпустили бета‑версию открытого VNC‑клиента Marionette для iOS и iPadOS](https://habr.com/ru/articles/1116582/?utm_campaign=1116582&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>  
