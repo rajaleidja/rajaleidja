@@ -145,11 +145,11 @@ Feel free to ask me anything, chat with me or send friend requests in social med
 
 ## Recent Blog Posts  
 <!-- BLOG-POST-LIST:START -->
+- [Analogue вернула в продажу адаптер для подключения ретроконсолей к ЭЛТ‑телевизорам](https://habr.com/ru/articles/1117652/?utm_campaign=1117652&utm_source=habrahabr&utm_medium=rss)
+- [Для Death Stranding Director’s Cut вышел мод с онлайн‑кооперативом на двоих](https://habr.com/ru/articles/1117644/?utm_campaign=1117644&utm_source=habrahabr&utm_medium=rss)
 - [В Китае представили гибрид робособаки и квадрокоптера для работы в труднодоступных регионах](https://habr.com/ru/articles/1117266/?utm_campaign=1117266&utm_source=habrahabr&utm_medium=rss)
 - [Разработчик обучил нейросеть узнавать шахматистов по времени хода](https://habr.com/ru/articles/1117176/?utm_campaign=1117176&utm_source=habrahabr&utm_medium=rss)
 - [Вышел Mastodon 5.0 с новым веб‑интерфейсом и единой страницей модерации](https://habr.com/ru/articles/1116724/?utm_campaign=1116724&utm_source=habrahabr&utm_medium=rss)
-- [Meta* заблокировала 1,5 млн аккаунтов в Австралии, чьих владельцев сочла младше 16 лет](https://habr.com/ru/articles/1116720/?utm_campaign=1116720&utm_source=habrahabr&utm_medium=rss)
-- [Apple Watch с функцией Siri Recap генерируют конспекты разговоров чужих людей](https://habr.com/ru/articles/1116710/?utm_campaign=1116710&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>  
