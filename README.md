@@ -145,11 +145,11 @@ Feel free to ask me anything, chat with me or send friend requests in social med
 
 ## Recent Blog Posts  
 <!-- BLOG-POST-LIST:START -->
+- [Lego выпустила набор с напечатанным на 3D‑принтере часовым механизмом](https://habr.com/ru/articles/1118620/?utm_campaign=1118620&utm_source=habrahabr&utm_medium=rss)
+- [В QEMU смягчили запрет на использование нейросетей в разработке](https://habr.com/ru/articles/1118600/?utm_campaign=1118600&utm_source=habrahabr&utm_medium=rss)
 - [Spotify сокращает 400 сотрудников и пересматривает работу офисов](https://habr.com/ru/articles/1118204/?utm_campaign=1118204&utm_source=habrahabr&utm_medium=rss)
 - [Nothing представила Ear &lpar;note&rpar; — наушники с AI‑диктофоном за 200 долларов](https://habr.com/ru/articles/1118186/?utm_campaign=1118186&utm_source=habrahabr&utm_medium=rss)
 - [MiniForge представила A4 — настольный фрезерный станок с ЧПУ за 270 долларов](https://habr.com/ru/articles/1118118/?utm_campaign=1118118&utm_source=habrahabr&utm_medium=rss)
-- [Studio 3e8 представила Mesa 1 — 3D‑принтер для печати металлом с помощью спекания слоёв в печи](https://habr.com/ru/articles/1117754/?utm_campaign=1117754&utm_source=habrahabr&utm_medium=rss)
-- [Одноплатники серии Raspberry Pi 5 получили поддержку режима сна с сохранением состояния системы](https://habr.com/ru/articles/1117724/?utm_campaign=1117724&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>  
