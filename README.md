@@ -145,11 +145,11 @@ Feel free to ask me anything, chat with me or send friend requests in social med
 
 ## Recent Blog Posts  
 <!-- BLOG-POST-LIST:START -->
+- [Samsung представила внешний SSD с магнитным креплением для смартфонов](https://habr.com/ru/articles/1118976/?utm_campaign=1118976&utm_source=habrahabr&utm_medium=rss)
+- [Инженер собрал 3D‑принтер, который наносит токопроводящие дорожки на печатные детали: результат пока неидеальный](https://habr.com/ru/articles/1118934/?utm_campaign=1118934&utm_source=habrahabr&utm_medium=rss)
+- [Моддер вывел iOS 27, запущенную в виртуальной среде, на экран смартфона в GTA 6](https://habr.com/ru/articles/1118716/?utm_campaign=1118716&utm_source=habrahabr&utm_medium=rss)
+- [На Raspberry Pi 5 запустили macOS 27 с графическим ускорением](https://habr.com/ru/articles/1118706/?utm_campaign=1118706&utm_source=habrahabr&utm_medium=rss)
 - [Lego выпустила набор с напечатанным на 3D‑принтере часовым механизмом](https://habr.com/ru/articles/1118620/?utm_campaign=1118620&utm_source=habrahabr&utm_medium=rss)
-- [В QEMU смягчили запрет на использование нейросетей в разработке](https://habr.com/ru/articles/1118600/?utm_campaign=1118600&utm_source=habrahabr&utm_medium=rss)
-- [Spotify сокращает 400 сотрудников и пересматривает работу офисов](https://habr.com/ru/articles/1118204/?utm_campaign=1118204&utm_source=habrahabr&utm_medium=rss)
-- [Nothing представила Ear &lpar;note&rpar; — наушники с AI‑диктофоном за 200 долларов](https://habr.com/ru/articles/1118186/?utm_campaign=1118186&utm_source=habrahabr&utm_medium=rss)
-- [MiniForge представила A4 — настольный фрезерный станок с ЧПУ за 270 долларов](https://habr.com/ru/articles/1118118/?utm_campaign=1118118&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>  
