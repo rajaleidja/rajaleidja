@@ -145,11 +145,11 @@ Feel free to ask me anything, chat with me or send friend requests in social med
 
 ## Recent Blog Posts  
 <!-- BLOG-POST-LIST:START -->
+- [В Японии предложили печатать опоры железнодорожных платформ на 3D‑принтере](https://habr.com/ru/articles/1119652/?utm_campaign=1119652&utm_source=habrahabr&utm_medium=rss)
+- [Unitree представила библиотеку навыков для роботов](https://habr.com/ru/articles/1119648/?utm_campaign=1119648&utm_source=habrahabr&utm_medium=rss)
 - [Epic Games выпустила Unreal Engine 5.9 с AI‑агентами в редакторе и разрешила публиковать форки](https://habr.com/ru/articles/1119380/?utm_campaign=1119380&utm_source=habrahabr&utm_medium=rss)
 - [Samsung представила внешний SSD с магнитным креплением для смартфонов](https://habr.com/ru/articles/1118976/?utm_campaign=1118976&utm_source=habrahabr&utm_medium=rss)
 - [Инженер собрал 3D‑принтер, который наносит токопроводящие дорожки на печатные детали: результат пока неидеальный](https://habr.com/ru/articles/1118934/?utm_campaign=1118934&utm_source=habrahabr&utm_medium=rss)
-- [Моддер вывел iOS 27, запущенную в виртуальной среде, на экран смартфона в GTA 6](https://habr.com/ru/articles/1118716/?utm_campaign=1118716&utm_source=habrahabr&utm_medium=rss)
-- [На Raspberry Pi 5 запустили macOS 27 с графическим ускорением](https://habr.com/ru/articles/1118706/?utm_campaign=1118706&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>  
