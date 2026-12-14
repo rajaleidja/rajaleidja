@@ -145,11 +145,11 @@ Feel free to ask me anything, chat with me or send friend requests in social med
 
 ## Recent Blog Posts  
 <!-- BLOG-POST-LIST:START -->
-- [В Японии предложили печатать опоры железнодорожных платформ на 3D‑принтере](https://habr.com/ru/articles/1119652/?utm_campaign=1119652&utm_source=habrahabr&utm_medium=rss)
-- [Unitree представила библиотеку навыков для роботов](https://habr.com/ru/articles/1119648/?utm_campaign=1119648&utm_source=habrahabr&utm_medium=rss)
-- [Epic Games выпустила Unreal Engine 5.9 с AI‑агентами в редакторе и разрешила публиковать форки](https://habr.com/ru/articles/1119380/?utm_campaign=1119380&utm_source=habrahabr&utm_medium=rss)
-- [Samsung представила внешний SSD с магнитным креплением для смартфонов](https://habr.com/ru/articles/1118976/?utm_campaign=1118976&utm_source=habrahabr&utm_medium=rss)
-- [Инженер собрал 3D‑принтер, который наносит токопроводящие дорожки на печатные детали: результат пока неидеальный](https://habr.com/ru/articles/1118934/?utm_campaign=1118934&utm_source=habrahabr&utm_medium=rss)
+- [Google разрабатывает apksim для запуска Android‑приложений на Mac и Linux без виртуальной машины](https://habr.com/ru/articles/1120036/?utm_campaign=1120036&utm_source=habrahabr&utm_medium=rss)
+- [Raspberry Pi Imager 2.1 больше не требует запускать интерфейс с правами администратора](https://habr.com/ru/articles/1120012/?utm_campaign=1120012&utm_source=habrahabr&utm_medium=rss)
+- [Дизайнер представил ComputerKIT Lite — набор для сборки «моноблока» из старого ноутбука и монитора](https://habr.com/ru/articles/1119730/?utm_campaign=1119730&utm_source=habrahabr&utm_medium=rss)
+- [Nakabayashi представила карманную мышь весом около 30 граммов](https://habr.com/ru/articles/1119680/?utm_campaign=1119680&utm_source=habrahabr&utm_medium=rss)
+- [Исследователи представили метод печати объёмных объектов из плоских деталей](https://habr.com/ru/articles/1119670/?utm_campaign=1119670&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>  
