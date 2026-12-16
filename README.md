@@ -145,11 +145,11 @@ Feel free to ask me anything, chat with me or send friend requests in social med
 
 ## Recent Blog Posts  
 <!-- BLOG-POST-LIST:START -->
-- [Google разрабатывает apksim для запуска Android‑приложений на Mac и Linux без виртуальной машины](https://habr.com/ru/articles/1120036/?utm_campaign=1120036&utm_source=habrahabr&utm_medium=rss)
-- [Raspberry Pi Imager 2.1 больше не требует запускать интерфейс с правами администратора](https://habr.com/ru/articles/1120012/?utm_campaign=1120012&utm_source=habrahabr&utm_medium=rss)
-- [Дизайнер представил ComputerKIT Lite — набор для сборки «моноблока» из старого ноутбука и монитора](https://habr.com/ru/articles/1119730/?utm_campaign=1119730&utm_source=habrahabr&utm_medium=rss)
-- [Nakabayashi представила карманную мышь весом около 30 граммов](https://habr.com/ru/articles/1119680/?utm_campaign=1119680&utm_source=habrahabr&utm_medium=rss)
-- [Исследователи представили метод печати объёмных объектов из плоских деталей](https://habr.com/ru/articles/1119670/?utm_campaign=1119670&utm_source=habrahabr&utm_medium=rss)
+- [Вышла PureDarwin 2026.12 — первый за восемь лет релиз открытой ОС на базе Darwin](https://habr.com/ru/articles/1120630/?utm_campaign=1120630&utm_source=habrahabr&utm_medium=rss)
+- [Rode выпустила свои первые беспроводные наушники NTH-50 Wireless](https://habr.com/ru/articles/1120622/?utm_campaign=1120622&utm_source=habrahabr&utm_medium=rss)
+- [Sandflow выпустила семейство локальных моделей Dust для генерации 3D‑объектов кодом](https://habr.com/ru/articles/1120620/?utm_campaign=1120620&utm_source=habrahabr&utm_medium=rss)
+- [CommaAI выпустила открытую систему автопилота openpilot 1.0 с единой нейросетью для выбора траектории и скорости](https://habr.com/ru/articles/1120618/?utm_campaign=1120618&utm_source=habrahabr&utm_medium=rss)
+- [На Android‑планшете OnePlus Pad 2 Pro запустили macOS 27 без виртуальной машины](https://habr.com/ru/articles/1120526/?utm_campaign=1120526&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>  
