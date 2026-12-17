@@ -145,11 +145,11 @@ Feel free to ask me anything, chat with me or send friend requests in social med
 
 ## Recent Blog Posts  
 <!-- BLOG-POST-LIST:START -->
+- [В Spotify появилось облачное хранилище для личных аудиофайлов](https://habr.com/ru/articles/1121608/?utm_campaign=1121608&utm_source=habrahabr&utm_medium=rss)
+- [Deep Robotics представила колёсного робота‑пса для перевозки грузов до 70 кг](https://habr.com/ru/articles/1121598/?utm_campaign=1121598&utm_source=habrahabr&utm_medium=rss)
+- [Разработчик встроил компактную LLM для исправления ошибок печати прямо в механическую клавиатуру Keychron](https://habr.com/ru/articles/1121574/?utm_campaign=1121574&utm_source=habrahabr&utm_medium=rss)
+- [На Printables появился каталог приложений и утилит для 3D‑печати](https://habr.com/ru/articles/1121512/?utm_campaign=1121512&utm_source=habrahabr&utm_medium=rss)
 - [Physical Intelligence показала π₁ — модель для управления роботами, которая выполняет задания по текстовым инструкциям](https://habr.com/ru/articles/1121446/?utm_campaign=1121446&utm_source=habrahabr&utm_medium=rss)
-- [Woofen анонсировал ЭЭГ‑шлем для собак, который должен помочь лучше понимать питомца](https://habr.com/ru/articles/1120952/?utm_campaign=1120952&utm_source=habrahabr&utm_medium=rss)
-- [Apple представила механизм App Replacement для удобного перевода пользователей на новое приложение](https://habr.com/ru/articles/1120920/?utm_campaign=1120920&utm_source=habrahabr&utm_medium=rss)
-- [Вышла PureDarwin 2026.12 — первый за восемь лет релиз открытой ОС на базе Darwin](https://habr.com/ru/articles/1120630/?utm_campaign=1120630&utm_source=habrahabr&utm_medium=rss)
-- [Rode выпустила свои первые беспроводные наушники NTH-50 Wireless](https://habr.com/ru/articles/1120622/?utm_campaign=1120622&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>  
