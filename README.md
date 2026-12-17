@@ -145,11 +145,11 @@ Feel free to ask me anything, chat with me or send friend requests in social med
 
 ## Recent Blog Posts  
 <!-- BLOG-POST-LIST:START -->
+- [Woofen анонсировал ЭЭГ‑шлем для собак, который должен помочь лучше понимать питомца](https://habr.com/ru/articles/1120952/?utm_campaign=1120952&utm_source=habrahabr&utm_medium=rss)
 - [Apple представила механизм App Replacement для удобного перевода пользователей на новое приложение](https://habr.com/ru/articles/1120920/?utm_campaign=1120920&utm_source=habrahabr&utm_medium=rss)
 - [Вышла PureDarwin 2026.12 — первый за восемь лет релиз открытой ОС на базе Darwin](https://habr.com/ru/articles/1120630/?utm_campaign=1120630&utm_source=habrahabr&utm_medium=rss)
 - [Rode выпустила свои первые беспроводные наушники NTH-50 Wireless](https://habr.com/ru/articles/1120622/?utm_campaign=1120622&utm_source=habrahabr&utm_medium=rss)
 - [Sandflow выпустила семейство локальных моделей Dust для генерации 3D‑объектов кодом](https://habr.com/ru/articles/1120620/?utm_campaign=1120620&utm_source=habrahabr&utm_medium=rss)
-- [CommaAI выпустила открытую систему автопилота openpilot 1.0 с единой нейросетью для выбора траектории и скорости](https://habr.com/ru/articles/1120618/?utm_campaign=1120618&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>  
