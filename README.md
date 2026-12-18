@@ -145,11 +145,11 @@ Feel free to ask me anything, chat with me or send friend requests in social med
 
 ## Recent Blog Posts  
 <!-- BLOG-POST-LIST:START -->
+- [Исследователи представили нейросеть, которая «застряла в прошлом»: её обучили на данных до конца 1999 года](https://habr.com/ru/articles/1122162/?utm_campaign=1122162&utm_source=habrahabr&utm_medium=rss)
+- [M5Stack представила Cardputer UNO Q — карманный Linux‑компьютер на базе Arduino UNO Q с клавиатурой и камерой](https://habr.com/ru/articles/1121964/?utm_campaign=1121964&utm_source=habrahabr&utm_medium=rss)
 - [Google Play обяжет разработчиков адаптировать игры под складные смартфоны](https://habr.com/ru/articles/1121734/?utm_campaign=1121734&utm_source=habrahabr&utm_medium=rss)
 - [Meta* открыла код Origami Studio — собственного инструмента для создания прототипов приложений](https://habr.com/ru/articles/1121732/?utm_campaign=1121732&utm_source=habrahabr&utm_medium=rss)
 - [Apple выпустила модель машинного обучения FLiTo для генерации 3D‑объектов по одному изображению](https://habr.com/ru/articles/1121730/?utm_campaign=1121730&utm_source=habrahabr&utm_medium=rss)
-- [В Spotify появилось облачное хранилище для личных аудиофайлов](https://habr.com/ru/articles/1121608/?utm_campaign=1121608&utm_source=habrahabr&utm_medium=rss)
-- [Deep Robotics представила колёсного робота‑пса для перевозки грузов до 70 кг](https://habr.com/ru/articles/1121598/?utm_campaign=1121598&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>  
