@@ -145,11 +145,11 @@ Feel free to ask me anything, chat with me or send friend requests in social med
 
 ## Recent Blog Posts  
 <!-- BLOG-POST-LIST:START -->
+- [Google Play обяжет разработчиков адаптировать игры под складные смартфоны](https://habr.com/ru/articles/1121734/?utm_campaign=1121734&utm_source=habrahabr&utm_medium=rss)
+- [Meta* открыла код Origami Studio — собственного инструмента для создания прототипов приложений](https://habr.com/ru/articles/1121732/?utm_campaign=1121732&utm_source=habrahabr&utm_medium=rss)
+- [Apple выпустила модель машинного обучения FLiTo для генерации 3D‑объектов по одному изображению](https://habr.com/ru/articles/1121730/?utm_campaign=1121730&utm_source=habrahabr&utm_medium=rss)
 - [В Spotify появилось облачное хранилище для личных аудиофайлов](https://habr.com/ru/articles/1121608/?utm_campaign=1121608&utm_source=habrahabr&utm_medium=rss)
 - [Deep Robotics представила колёсного робота‑пса для перевозки грузов до 70 кг](https://habr.com/ru/articles/1121598/?utm_campaign=1121598&utm_source=habrahabr&utm_medium=rss)
-- [Разработчик встроил компактную LLM для исправления ошибок печати прямо в механическую клавиатуру Keychron](https://habr.com/ru/articles/1121574/?utm_campaign=1121574&utm_source=habrahabr&utm_medium=rss)
-- [На Printables появился каталог приложений и утилит для 3D‑печати](https://habr.com/ru/articles/1121512/?utm_campaign=1121512&utm_source=habrahabr&utm_medium=rss)
-- [Physical Intelligence показала π₁ — модель для управления роботами, которая выполняет задания по текстовым инструкциям](https://habr.com/ru/articles/1121446/?utm_campaign=1121446&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>  
