@@ -145,11 +145,11 @@ Feel free to ask me anything, chat with me or send friend requests in social med
 
 ## Recent Blog Posts  
 <!-- BLOG-POST-LIST:START -->
+- [Для Nintendo Switch 2 выпустили Steamgrator — клиент Steam с возможностью запуска Windows‑игр](https://habr.com/ru/articles/1126430/?utm_campaign=1126430&utm_source=habrahabr&utm_medium=rss)
 - [AI‑агент «Действуй!» от «Яндекса» теперь создаёт персональные подкасты](https://habr.com/ru/articles/1124996/?utm_campaign=1124996&utm_source=habrahabr&utm_medium=rss)
 - [Разработчик выпустил утилиту, которая объединяет несколько MacBook для запуска LLM](https://habr.com/ru/articles/1124968/?utm_campaign=1124968&utm_source=habrahabr&utm_medium=rss)
 - [Состоялся релиз Swift SDK 1.0 для MCP](https://habr.com/ru/articles/1124952/?utm_campaign=1124952&utm_source=habrahabr&utm_medium=rss)
 - [В «Яндекс Go» появилось роботакси нового поколения на базе гибридного кроссовера Kaiyi X7](https://habr.com/ru/articles/1124938/?utm_campaign=1124938&utm_source=habrahabr&utm_medium=rss)
-- [Разработчики представили смартфон Violet Phone, приложения для которого надо навайбкодить самостоятельно](https://habr.com/ru/articles/1124860/?utm_campaign=1124860&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>  
